@@ -1,5 +1,3 @@
-# lakma17-Impact-of-fertilizer-management-on-nitrous-oxide-emissions-and-crop-yield
-
 # 🌱 Impact of Fertilizer Management on Nitrous Oxide Emissions and Crop Yield
 
 ## 📊 Presentation
